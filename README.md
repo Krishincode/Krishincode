@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm Krish Kumar, pursuing a dual degree — B.Tech in Computer Science at RTU Kota and BS in Data Science at IIT Madras.</h1>
-<h3 align="center">A passionate backend developer from India</h3>
+<h1 align="center">Hi 👋, I'm Krish Kumar</h1>
+<h3 align="center">A passionate backend developer from India pursuing a dual degree — B.Tech in Computer Science at RTU Kota and BS in Data Science at IIT Madras.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=krishincode&label=Profile%20views&color=0e75b6&style=flat" alt="krishincode" /> </p>
 
