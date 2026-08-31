@@ -1,4 +1,3 @@
-# Hey, I am Krish
 # 💫 About Me
 
 👋 Hi, I'm **Krish Kumar**.
