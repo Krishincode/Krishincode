@@ -1,6 +1,4 @@
-# 💫 About Me
-
-👋 Hi, I'm **Krish Kumar**.
+# 💫 hi, i'm krish
 
 🎓 Dual Degree student at **IIT Madras & RTU Kota**
 
