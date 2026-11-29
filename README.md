@@ -1,4 +1,4 @@
-# 💫 hi, i'm krish
+# 💫 Hi, i'm krish
 
 🎓 Dual Degree student at **IIT Madras & RTU Kota**
 
