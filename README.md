@@ -1,77 +1,122 @@
-# 💫 Hi, i'm krish
+# 👋 Hey, I'm Krish Kumar
 
-🎓 Dual Degree student at **IIT Madras & RTU Kota**
+<div align="center">
 
-🔭 Currently working on **Python & Backend Development**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Python+Developer+%F0%9F%90%8D;Backend+Development+Enthusiast+%E2%9A%99%EF%B8%8F;AI+Engineering+Learner+%F0%9F%A4%96;Building+Things+That+Matter+%F0%9F%9A%80" alt="Typing SVG" />
 
-🌱 Currently learning **Python, SQL, FastAPI, Git & GitHub**
+🎓 Dual Degree Student | IIT Madras & RTU Kota
 
-💻 Interested in **Backend Development, DSA & Open Source**
+📍 India
 
-👯 Looking to collaborate on **Open Source & Web Development Projects**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/krish-kumar-a00b1435b)
+[![Medium](https://img.shields.io/badge/Medium-Read%20My%20Blogs-black?style=for-the-badge&logo=medium)](https://medium.com/@krishsah952)
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:krishsah952@gmail.com)
 
-🤝 Looking to improve my knowledge of **Backend Development & System Design**
+</div>
 
-💬 Ask me about **Python, Git & Backend Development**
+---
 
-⚡ Fun fact: **I enjoy building projects while learning new technologies.**
+## 🧑‍💻 About Me
 
+- 🔭 Currently working on **Python & Backend Development**
+- 🌱 Exploring **AI Engineering, LLMs and Backend Systems**
+- 💻 Interested in **DSA, Open Source & Software Engineering**
+- 🤝 Open to collaborating on interesting projects
+- 🎯 Focused on becoming an independent software engineer
+- ⚡ I enjoy learning by building real-world projects.
 
-## 🌐 Connect With Me
+---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/krish-kumar-a00b1435b)
-[![Medium](https://img.shields.io/badge/Medium-12100E.svg?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@krishsah952)
-[![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=for-the-badge&logo=reddit&logoColor=white)](https://reddit.com/user/MiserableMall9478)
-[![Email](https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:krishsah952@gmail.com)
+## ⚡ Tech Stack
 
+### Languages
+<p>
+<img src="https://skillicons.dev/icons?i=python,c,cpp" />
+</p>
 
-## 🧠 Coding Profiles
+### Backend & Development
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,django,flask,git,github" />
+</p>
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116.svg?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/YOUR_USERNAME/)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-298D46.svg?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/YOUR_USERNAME/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64.svg?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/YOUR_USERNAME/)
+### Database & Data Science
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,numpy,pandas" />
+</p>
 
+### Tools & Platforms
+<p>
+<img src="https://skillicons.dev/icons?i=linux,vscode,figma,postman" />
+</p>
 
-## 💻 Tech Stack
+---
 
-### 👨‍💻 Languages
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB.svg?style=for-the-badge&logo=python&logoColor=white)
+## 📊 GitHub Analytics
 
+<div align="center">
 
-### ⚙️ Backend & Web
-![Django](https://img.shields.io/badge/Django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688.svg?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Krishincode&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Krishincode&theme=tokyonight&hide_border=true" />
 
-### 🗄️ Database
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krishincode&layout=compact&theme=tokyonight&hide_border=true" />
 
+</div>
 
-### 📊 Data & Visualization
-![NumPy](https://img.shields.io/badge/NumPy-013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+---
 
+## 📈 Contribution Activity
 
-### 🛠️ Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+<div align="center">
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Krishincode&theme=tokyo-night&hide_border=true" width="100%" />
 
-## 📈 GitHub Stats
+</div>
 
-![](https://github-readme-stats.shion.dev/api?username=Krishincode&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
+---
 
-![](https://streak-stats.demolab.com/?user=Krishincode&theme=dark&hide_border=false)
+## 🏆 GitHub Achievements
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Krishincode&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<div align="center">
 
+<img src="https://github-profile-trophy.vercel.app/?username=Krishincode&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" />
 
-## 👀 Profile Views
+</div>
 
-[![](https://komarev.com/ghpvc/?username=Krishincode&icon=0&color=0)](https://visitcount.itsvg.in)
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Krishincode/Krishincode/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+
+</div>
+
+*Requires a GitHub Actions workflow to generate the animation.*
+
+---
+
+## 💻 Coding Profiles
+
+<div align="center">
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/YOUR_USERNAME/)
+
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/YOUR_USERNAME/)
+
+[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/YOUR_USERNAME/)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💫 "Consistency beats motivation. Build, learn, repeat."
+
+<img src="https://komarev.com/ghpvc/?username=Krishincode&label=Profile%20Views&color=00F7FF&style=for-the-badge" />
+
+**Thanks for visiting! ⭐**
+
+</div>
