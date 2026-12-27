@@ -1,46 +1,52 @@
 <svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#05070c" />
-      <stop offset="30%" stop-color="#2b040a" />
-      <stop offset="55%" stop-color="#6e0712" />
-      <stop offset="80%" stop-color="#1a050b" />
-      <stop offset="100%" stop-color="#05070c" />
+    
+    <linearGradient id="marvelRedOverlay" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a0208" stop-opacity="0.72" />
+      <stop offset="35%" stop-color="#b80f1a" stop-opacity="0.58" />
+      <stop offset="65%" stop-color="#e62429" stop-opacity="0.52" />
+      <stop offset="100%" stop-color="#0d0214" stop-opacity="0.78" />
     </linearGradient>
 
-    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#ff1e27" stop-opacity="0.65" />
-      <stop offset="50%" stop-color="#8c0814" stop-opacity="0.25" />
-      <stop offset="100%" stop-color="#05070c" stop-opacity="0" />
+    
+    <linearGradient id="heroGoldText" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="60%" stop-color="#f8fafc" />
+      <stop offset="88%" stop-color="#ffe066" />
+      <stop offset="100%" stop-color="#ffaa00" />
+    </linearGradient>
+
+    
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f7ff" />
+      <stop offset="50%" stop-color="#ff2429" />
+      <stop offset="100%" stop-color="#ffd700" />
+    </linearGradient>
+
+    
+    <radialGradient id="vignette" cx="50%" cy="50%" r="68%">
+      <stop offset="35%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="100%" stop-color="#050208" stop-opacity="0.82" />
     </radialGradient>
 
-    <linearGradient id="metalText" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" />
-      <stop offset="55%" stop-color="#e8f4ff" />
-      <stop offset="85%" stop-color="#ffd700" />
-      <stop offset="100%" stop-color="#ff9900" />
-    </linearGradient>
-
-    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00f7ff" stop-opacity="0" />
-      <stop offset="50%" stop-color="#00f7ff" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#00f7ff" stop-opacity="0" />
-    </linearGradient>
-
-    <pattern id="hexMesh" width="28" height="49" patternUnits="userSpaceOnUse">
-      <path d="M14 0 L28 8 L28 24 L14 32 L0 24 L0 8 Z M14 32 L14 49" fill="none" stroke="#ffffff" stroke-opacity="0.055" stroke-width="1" />
+    
+    <pattern id="halftone" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#000000" fill-opacity="0.22" />
+    </pattern>
+    <pattern id="comicPanels" width="240" height="150" patternUnits="userSpaceOnUse">
+      <rect x="4" y="4" width="232" height="142" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2.5" />
     </pattern>
 
-    <filter id="cyanGlow" x="-30%" y="-30%" width="160%" height="160%">
+    
+    <filter id="cinemaGlow" x="-25%" y="-25%" width="150%" height="150%">
       <feGaussianBlur stdDeviation="4.5" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
-
-    <filter id="redGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="6" result="blur" />
+    <filter id="redAura" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="7" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
@@ -48,106 +54,124 @@
     </filter>
   </defs>
 
-  <rect width="1200" height="300" rx="18" fill="url(#bgGrad)" />
-  <rect width="1200" height="300" rx="18" fill="url(#hexMesh)" />
-  <rect width="1200" height="300" rx="18" fill="url(#coreGlow)" />
+  
+  <rect width="1200" height="300" rx="16" fill="#08030a" />
 
-  <rect x="-200" y="0" width="180" height="300" fill="url(#scanBeam)">
-    <animate attributeName="x" from="-200" to="1300" dur="5.5s" repeatCount="indefinite" />
+  
+  <g opacity="0">
+    <animate attributeName="opacity" values="1;1;0;0;0;0;0;0;0;0;0;0" dur="3.6s" repeatCount="indefinite" />
+    <rect width="1200" height="300" rx="16" fill="#6b050c" />
+    <polygon points="480,20 720,20 760,120 710,270 600,295 490,270 440,120" fill="#ffd700" fill-opacity="0.28" stroke="#ffd700" stroke-width="3.5" />
+    <polygon points="500,125 575,140 565,158 495,148" fill="#00f7ff" filter="url(#cinemaGlow)" />
+    <polygon points="700,125 625,140 635,158 705,148" fill="#00f7ff" filter="url(#cinemaGlow)" />
+    <circle cx="190" cy="150" r="78" fill="none" stroke="#00f7ff" stroke-width="6" stroke-dasharray="22 10" opacity="0.6" />
+    <circle cx="1010" cy="150" r="78" fill="none" stroke="#ffd700" stroke-width="6" stroke-dasharray="16 10" opacity="0.6" />
+  </g>
+
+  
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0;0;0;0;0;0;0" dur="3.6s" repeatCount="indefinite" />
+    <rect width="1200" height="300" rx="16" fill="#091d4a" />
+    <g transform="translate(600, 150)" opacity="0.65">
+      <circle r="138" fill="#ff1e27" />
+      <circle r="106" fill="#ffffff" />
+      <circle r="76" fill="#ff1e27" />
+      <circle r="48" fill="#0044cc" />
+      <polygon points="0,-38 11,-12 38,-12 16,5 24,32 0,16 -24,32 -16,5 -38,-12 -11,-12" fill="#ffffff" />
+    </g>
+  </g>
+
+  
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0;0;1;1;0;0;0;0;0;0" dur="3.6s" repeatCount="indefinite" />
+    <rect width="1200" height="300" rx="16" fill="#06152e" />
+    <polyline points="220,0 165,110 245,120 145,300" fill="none" stroke="#00f7ff" stroke-width="8" filter="url(#cinemaGlow)" />
+    <polyline points="980,0 1035,100 945,130 1065,300" fill="none" stroke="#00f7ff" stroke-width="8" filter="url(#cinemaGlow)" />
+    <g transform="translate(600, 140)" opacity="0.55">
+      <rect x="-85" y="-55" width="170" height="95" rx="12" fill="#e2e8f0" stroke="#00f7ff" stroke-width="5" />
+      <rect x="-14" y="40" width="28" height="105" rx="4" fill="#94a3b8" />
+    </g>
+  </g>
+
+  
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0;0;0;0;1;1;0;0;0;0" dur="3.6s" repeatCount="indefinite" />
+    <rect width="1200" height="300" rx="16" fill="#b30b19" />
+    <g stroke="#000000" stroke-opacity="0.5" stroke-width="3.5" fill="none">
+      <line x1="600" y1="150" x2="0" y2="0" />
+      <line x1="600" y1="150" x2="1200" y2="0" />
+      <line x1="600" y1="150" x2="0" y2="300" />
+      <line x1="600" y1="150" x2="1200" y2="300" />
+      <circle cx="600" cy="150" r="70" />
+      <circle cx="600" cy="150" r="145" />
+      <circle cx="600" cy="150" r="225" />
+    </g>
+    <path d="M 430 100 Q 490 190 565 155 Q 520 95 430 100 Z" fill="#ffffff" stroke="#000000" stroke-width="10" opacity="0.8" />
+    <path d="M 770 100 Q 710 190 635 155 Q 680 95 770 100 Z" fill="#ffffff" stroke="#000000" stroke-width="10" opacity="0.8" />
+  </g>
+
+  
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0;0;0;0;0;0;1;1;0;0" dur="3.6s" repeatCount="indefinite" />
+    <rect width="1200" height="300" rx="16" fill="#260d02" />
+    <g transform="translate(600, 150)" opacity="0.85">
+      <circle r="128" fill="none" stroke="#ff7b00" stroke-width="7" stroke-dasharray="20 8 6 8" filter="url(#cinemaGlow)" />
+      <circle r="96" fill="none" stroke="#ffd700" stroke-width="3.5" stroke-dasharray="10 6" />
+      <rect x="-66" y="-66" width="132" height="132" fill="none" stroke="#ff7b00" stroke-width="3.5" transform="rotate(45)" />
+      <rect x="-66" y="-66" width="132" height="132" fill="none" stroke="#ffd700" stroke-width="2.5" />
+    </g>
+  </g>
+
+  
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0;0;0;0;0;0;0;0;1;1" dur="3.6s" repeatCount="indefinite" />
+    <rect width="1200" height="300" rx="16" fill="#18042b" />
+    <g stroke="#d500ff" stroke-width="8" stroke-linecap="round" filter="url(#cinemaGlow)" opacity="0.8">
+      <line x1="250" y1="30" x2="480" y2="270" />
+      <line x1="310" y1="20" x2="540" y2="260" />
+      <line x1="370" y1="10" x2="600" y2="250" />
+    </g>
+    <circle cx="920" cy="150" r="115" fill="#00ff66" fill-opacity="0.28" stroke="#00ff66" stroke-width="4.5" stroke-dasharray="25 12" />
+  </g>
+
+  
+  <rect width="1200" height="300" rx="16" fill="url(#comicPanels)" />
+  <rect width="1200" height="300" rx="16" fill="url(#marvelRedOverlay)" />
+  <rect width="1200" height="300" rx="16" fill="url(#halftone)" />
+  <rect width="1200" height="300" rx="16" fill="url(#vignette)" />
+
+  
+  <rect x="0" y="-10" width="1200" height="5" fill="#00f7ff" fill-opacity="0.22">
+    <animate attributeName="y" from="-10" to="310" dur="2.2s" repeatCount="indefinite" />
   </rect>
 
-  <polygon points="0,300 220,0 250,0 30,300" fill="#e62429" fill-opacity="0.18" />
-  <polygon points="265,0 280,0 60,300 45,300" fill="#ffd700" fill-opacity="0.14" />
-  <polygon points="950,300 1170,0 1200,0 980,300" fill="#e62429" fill-opacity="0.18" />
+  
+  <g transform="translate(600, 145)">
+    <line x1="-385" y1="-68" x2="385" y2="-68" stroke="#ffd700" stroke-width="3.5" opacity="0.95" />
+    <line x1="-385" y1="44" x2="385" y2="44" stroke="#00f7ff" stroke-width="3.5" opacity="0.95" />
 
-  <g stroke="#00f7ff" stroke-width="2.5" fill="none" opacity="0.85" filter="url(#cyanGlow)">
-    <path d="M 18 52 L 18 18 L 52 18" />
-    <path d="M 1148 18 L 1182 18 L 1182 52" />
-    <path d="M 18 248 L 18 282 L 52 282" />
-    <path d="M 1148 282 L 1182 282 L 1182 248" />
-  </g>
+    
+    <rect x="-385" y="-64" width="770" height="104" fill="#d90429" fill-opacity="0.72" />
 
-  <rect x="12" y="12" width="1176" height="276" rx="12" fill="none" stroke="#e62429" stroke-opacity="0.55" stroke-width="1.5" />
-
-  <g transform="translate(130, 150)">
-    <circle r="82" fill="none" stroke="#00f7ff" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="24 10 6 10">
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="16s" repeatCount="indefinite" />
-    </circle>
-    <circle r="64" fill="none" stroke="#e62429" stroke-opacity="0.8" stroke-width="4" stroke-dasharray="32 12">
-      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="10s" repeatCount="indefinite" />
-    </circle>
-    <circle r="48" fill="none" stroke="#ffd700" stroke-opacity="0.65" stroke-width="2" stroke-dasharray="10 8">
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite" />
-    </circle>
-    <polygon points="0,-32 30,22 -30,22" fill="#00f7ff" fill-opacity="0.22" stroke="#00f7ff" stroke-width="3" filter="url(#cyanGlow)">
-      <animate attributeName="fill-opacity" values="0.18;0.55;0.18" dur="2.2s" repeatCount="indefinite" />
-    </polygon>
-    <polygon points="0,-16 15,12 -15,12" fill="#ffffff" opacity="0.95" filter="url(#cyanGlow)">
-      <animate attributeName="opacity" values="0.6;1;0.6" dur="1.8s" repeatCount="indefinite" />
-    </polygon>
-  </g>
-
-  <g transform="translate(1070, 150)">
-    <circle r="82" fill="none" stroke="#e62429" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="16 10">
-      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite" />
-    </circle>
-    <circle r="62" fill="none" stroke="#ffd700" stroke-opacity="0.55" stroke-width="2.5" stroke-dasharray="40 16">
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite" />
-    </circle>
-    <circle r="44" fill="#e62429" fill-opacity="0.15" stroke="#00f7ff" stroke-opacity="0.6" stroke-width="1.5" />
-    <text x="0" y="18" text-anchor="middle" fill="#ffffff" font-family="Impact, &#39;Arial Black&#39;, sans-serif" font-size="56" filter="url(#redGlow)">A</text>
-    <line x1="-26" y1="6" x2="34" y2="6" stroke="#00f7ff" stroke-width="3" filter="url(#cyanGlow)" />
-  </g>
-
-  <text x="38" y="42" fill="#00f7ff" font-family="&#39;Courier New&#39;, monospace" font-size="13" font-weight="bold" letter-spacing="2">
-    J.A.R.V.I.S // MARK-85 ONLINE
-  </text>
-
-  <g transform="translate(950, 22)">
-    <rect width="212" height="32" rx="3" fill="#e62429" filter="url(#redGlow)" />
-    <rect x="2" y="2" width="208" height="28" rx="2" fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="1" />
-    <text x="106" y="22" text-anchor="middle" fill="#ffffff" font-family="Impact, &#39;Arial Black&#39;, sans-serif" font-size="18" letter-spacing="2.5">
-      MARVEL EDITION
+    
+    <text x="0" y="17" text-anchor="middle" fill="#000000" fill-opacity="0.6" font-family="Impact, &#39;Arial Black&#39;, sans-serif" font-size="92" letter-spacing="10" dx="4" dy="5">
+      KRISH KUMAR
+    </text>
+    <text x="0" y="17" text-anchor="middle" fill="url(#heroGoldText)" font-family="Impact, &#39;Arial Black&#39;, sans-serif" font-size="92" letter-spacing="10" filter="url(#redAura)">
+      KRISH KUMAR
     </text>
   </g>
 
-  <text x="600" y="138" text-anchor="middle" fill="#e62429" font-family="Impact, &#39;Arial Black&#39;, sans-serif" font-size="76" letter-spacing="8" dx="4" dy="5" filter="url(#redGlow)">
-    KRISH KUMAR
-  </text>
-  <text x="600" y="138" text-anchor="middle" fill="url(#metalText)" font-family="Impact, &#39;Arial Black&#39;, sans-serif" font-size="76" letter-spacing="8">
-    KRISH KUMAR
+  
+  <text x="600" y="228" text-anchor="middle" fill="#ffffff" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="19" font-weight="800" letter-spacing="6.5">
+    S T U D I O S  •  @ K R I S H I N C O D E
   </text>
 
-  <line x1="300" y1="166" x2="900" y2="166" stroke="#e62429" stroke-width="2.5" opacity="0.8" />
-  <line x1="430" y1="166" x2="770" y2="166" stroke="#00f7ff" stroke-width="3" filter="url(#cyanGlow)" />
-  <polygon points="600,159 612,166 600,173 588,166" fill="#ffd700" filter="url(#cyanGlow)" />
-
-  <text x="600" y="204" text-anchor="middle" fill="#f0f6fc" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="2">
-    PYTHON  •  BACKEND  •  AI ENGINEERING  •  IIT MADRAS + RTU KOTA
+  
+  <text x="600" y="266" text-anchor="middle" fill="#00f7ff" font-family="&#39;Courier New&#39;, monospace" font-size="14" font-weight="bold" letter-spacing="2.5" filter="url(#cinemaGlow)">
+    PYTHON  |  BACKEND  |  AI ENGINEERING  |  IIT MADRAS + RTU KOTA
   </text>
 
-  <g transform="translate(600, 236)" filter="url(#cyanGlow)">
-    <circle cx="-75" cy="0" r="5.5" fill="#00bfff">
-      <animate attributeName="r" values="4.5;6.5;4.5" dur="2.4s" begin="0s" repeatCount="indefinite" />
-    </circle>
-    <circle cx="-45" cy="0" r="5.5" fill="#ffd700">
-      <animate attributeName="r" values="4.5;6.5;4.5" dur="2.4s" begin="0.4s" repeatCount="indefinite" />
-    </circle>
-    <circle cx="-15" cy="0" r="5.5" fill="#ff2424">
-      <animate attributeName="r" values="4.5;6.5;4.5" dur="2.4s" begin="0.8s" repeatCount="indefinite" />
-    </circle>
-    <circle cx="15" cy="0" r="5.5" fill="#bf00ff">
-      <animate attributeName="r" values="4.5;6.5;4.5" dur="2.4s" begin="1.2s" repeatCount="indefinite" />
-    </circle>
-    <circle cx="45" cy="0" r="5.5" fill="#00ff66">
-      <animate attributeName="r" values="4.5;6.5;4.5" dur="2.4s" begin="1.6s" repeatCount="indefinite" />
-    </circle>
-    <circle cx="75" cy="0" r="5.5" fill="#ff8c00">
-      <animate attributeName="r" values="4.5;6.5;4.5" dur="2.4s" begin="2.0s" repeatCount="indefinite" />
-    </circle>
-  </g>
-
-  <text x="600" y="272" text-anchor="middle" fill="#00f7ff" font-family="&#39;Courier New&#39;, monospace" font-size="12.5" font-weight="bold" letter-spacing="3.5" opacity="0.9">
-    [ AVENGERS INITIATIVE // @KRISHINCODE // POWER LEVEL 400% ]
-  </text>
+  
+  <rect x="6" y="6" width="1188" height="288" rx="12" fill="none" stroke="url(#borderGrad)" stroke-opacity="0.75" stroke-width="2.5" />
 </svg>
