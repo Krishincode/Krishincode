@@ -1,7 +1,9 @@
 <div align="center">
 
-<!-- Animated Dynamic Wave Banner behind KRISH KUMAR -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=KRISH%20KUMAR&fontSize=44&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Python%20%7C%20Backend%20%7C%20AI%20Engineering%20%7C%20IIT%20Madras%20%2B%20RTU%20Kota&descAlignY=58&descSize=15" alt="Krish Kumar Dynamic Header" />
+<!-- Custom Animated Avengers + Stark HUD Header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6b0f1a,100:b91372&height=200&section=header&text=KRISH%20KUMAR&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Python%20%7C%20Backend%20%7C%20AI%20Engineering%20%7C%20IIT%20Madras%20%2B%20RTU%20Kota&descAlignY=58&descSize=15" alt="Krish Kumar Avengers Header" />
+
+<br/><br/>
 
 <!-- Dynamic Terminal Typing SVG -->
 <a href="https://github.com/Krishincode">
