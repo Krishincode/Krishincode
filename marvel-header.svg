@@ -1,1 +1,153 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070c" />
+      <stop offset="30%" stop-color="#2b040a" />
+      <stop offset="55%" stop-color="#6e0712" />
+      <stop offset="80%" stop-color="#1a050b" />
+      <stop offset="100%" stop-color="#05070c" />
+    </linearGradient>
 
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff1e27" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#8c0814" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#05070c" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="metalText" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#e8f4ff" />
+      <stop offset="85%" stop-color="#ffd700" />
+      <stop offset="100%" stop-color="#ff9900" />
+    </linearGradient>
+
+    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f7ff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00f7ff" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#00f7ff" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="hexMesh" width="28" height="49" patternUnits="userSpaceOnUse">
+      <path d="M14 0 L28 8 L28 24 L14 32 L0 24 L0 8 Z M14 32 L14 49" fill="none" stroke="#ffffff" stroke-opacity="0.055" stroke-width="1" />
+    </pattern>
+
+    <filter id="cyanGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="redGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bgGrad)" />
+  <rect width="1200" height="300" rx="18" fill="url(#hexMesh)" />
+  <rect width="1200" height="300" rx="18" fill="url(#coreGlow)" />
+
+  <rect x="-200" y="0" width="180" height="300" fill="url(#scanBeam)">
+    <animate attributeName="x" from="-200" to="1300" dur="5.5s" repeatCount="indefinite" />
+  </rect>
+
+  <polygon points="0,300 220,0 250,0 30,300" fill="#e62429" fill-opacity="0.18" />
+  <polygon points="265,0 280,0 60,300 45,300" fill="#ffd700" fill-opacity="0.14" />
+  <polygon points="950,300 1170,0 1200,0 980,300" fill="#e62429" fill-opacity="0.18" />
+
+  <g stroke="#00f7ff" stroke-width="2.5" fill="none" opacity="0.85" filter="url(#cyanGlow)">
+    <path d="M 18 52 L 18 18 L 52 18" />
+    <path d="M 1148 18 L 1182 18 L 1182 52" />
+    <path d="M 18 248 L 18 282 L 52 282" />
+    <path d="M 1148 282 L 1182 282 L 1182 248" />
+  </g>
+
+  <rect x="12" y="12" width="1176" height="276" rx="12" fill="none" stroke="#e62429" stroke-opacity="0.55" stroke-width="1.5" />
+
+  <g transform="translate(130, 150)">
+    <circle r="82" fill="none" stroke="#00f7ff" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="24 10 6 10">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="16s" repeatCount="indefinite" />
+    </circle>
+    <circle r="64" fill="none" stroke="#e62429" stroke-opacity="0.8" stroke-width="4" stroke-dasharray="32 12">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="10s" repeatCount="indefinite" />
+    </circle>
+    <circle r="48" fill="none" stroke="#ffd700" stroke-opacity="0.65" stroke-width="2" stroke-dasharray="10 8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite" />
+    </circle>
+    <polygon points="0,-32 30,22 -30,22" fill="#00f7ff" fill-opacity="0.22" stroke="#00f7ff" stroke-width="3" filter="url(#cyanGlow)">
+      <animate attributeName="fill-opacity" values="0.18;0.55;0.18" dur="2.2s" repeatCount="indefinite" />
+    </polygon>
+    <polygon points="0,-16 15,12 -15,12" fill="#ffffff" opacity="0.95" filter="url(#cyanGlow)">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="1.8s" repeatCount="indefinite" />
+    </polygon>
+  </g>
+
+  <g transform="translate(1070, 150)">
+    <circle r="82" fill="none" stroke="#e62429" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="16 10">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite" />
+    </circle>
+    <circle r="62" fill="none" stroke="#ffd700" stroke-opacity="0.55" stroke-width="2.5" stroke-dasharray="40 16">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite" />
+    </circle>
+    <circle r="44" fill="#e62429" fill-opacity="0.15" stroke="#00f7ff" stroke-opacity="0.6" stroke-width="1.5" />
+    <text x="0" y="18" text-anchor="middle" fill="#ffffff" font-family="Impact, &#39;Arial Black&#39;, sans-serif" font-size="56" filter="url(#redGlow)">A</text>
+    <line x1="-26" y1="6" x2="34" y2="6" stroke="#00f7ff" stroke-width="3" filter="url(#cyanGlow)" />
+  </g>
+
+  <text x="38" y="42" fill="#00f7ff" font-family="&#39;Courier New&#39;, monospace" font-size="13" font-weight="bold" letter-spacing="2">
+    J.A.R.V.I.S // MARK-85 ONLINE
+  </text>
+
+  <g transform="translate(950, 22)">
+    <rect width="212" height="32" rx="3" fill="#e62429" filter="url(#redGlow)" />
+    <rect x="2" y="2" width="208" height="28" rx="2" fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="1" />
+    <text x="106" y="22" text-anchor="middle" fill="#ffffff" font-family="Impact, &#39;Arial Black&#39;, sans-serif" font-size="18" letter-spacing="2.5">
+      MARVEL EDITION
+    </text>
+  </g>
+
+  <text x="600" y="138" text-anchor="middle" fill="#e62429" font-family="Impact, &#39;Arial Black&#39;, sans-serif" font-size="76" letter-spacing="8" dx="4" dy="5" filter="url(#redGlow)">
+    KRISH KUMAR
+  </text>
+  <text x="600" y="138" text-anchor="middle" fill="url(#metalText)" font-family="Impact, &#39;Arial Black&#39;, sans-serif" font-size="76" letter-spacing="8">
+    KRISH KUMAR
+  </text>
+
+  <line x1="300" y1="166" x2="900" y2="166" stroke="#e62429" stroke-width="2.5" opacity="0.8" />
+  <line x1="430" y1="166" x2="770" y2="166" stroke="#00f7ff" stroke-width="3" filter="url(#cyanGlow)" />
+  <polygon points="600,159 612,166 600,173 588,166" fill="#ffd700" filter="url(#cyanGlow)" />
+
+  <text x="600" y="204" text-anchor="middle" fill="#f0f6fc" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="2">
+    PYTHON  •  BACKEND  •  AI ENGINEERING  •  IIT MADRAS + RTU KOTA
+  </text>
+
+  <g transform="translate(600, 236)" filter="url(#cyanGlow)">
+    <circle cx="-75" cy="0" r="5.5" fill="#00bfff">
+      <animate attributeName="r" values="4.5;6.5;4.5" dur="2.4s" begin="0s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="-45" cy="0" r="5.5" fill="#ffd700">
+      <animate attributeName="r" values="4.5;6.5;4.5" dur="2.4s" begin="0.4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="-15" cy="0" r="5.5" fill="#ff2424">
+      <animate attributeName="r" values="4.5;6.5;4.5" dur="2.4s" begin="0.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="15" cy="0" r="5.5" fill="#bf00ff">
+      <animate attributeName="r" values="4.5;6.5;4.5" dur="2.4s" begin="1.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="45" cy="0" r="5.5" fill="#00ff66">
+      <animate attributeName="r" values="4.5;6.5;4.5" dur="2.4s" begin="1.6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="75" cy="0" r="5.5" fill="#ff8c00">
+      <animate attributeName="r" values="4.5;6.5;4.5" dur="2.4s" begin="2.0s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <text x="600" y="272" text-anchor="middle" fill="#00f7ff" font-family="&#39;Courier New&#39;, monospace" font-size="12.5" font-weight="bold" letter-spacing="3.5" opacity="0.9">
+    [ AVENGERS INITIATIVE // @KRISHINCODE // POWER LEVEL 400% ]
+  </text>
+</svg>
