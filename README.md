@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Animated Cyberpunk Wave Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:161b22,100:00f7ff&height=210&section=header&text=KRISH%20KUMAR&fontSize=56&fontColor=00f7ff&animation=twinkling&fontAlignY=38&desc=Python%20%E2%80%A2%20Backend%20Systems%20%E2%80%A2%20AI%20Engineering%20%E2%80%A2%20IIT%20Madras%20%26%20RTU%20Kota&descAlignY=62&descSize=16&descColor=c9d1d9" alt="Krish Kumar Header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:161b22,100:00f7ff&height=200&section=header&text=KRISH%20KUMAR&fontSize=42&fontColor=00f7ff&animation=twinkling&fontAlignY=35&desc=Python%20%E2%80%A2%20Backend%20%E2%80%A2%20AI%20Engineering%20%E2%80%A2%20IITM%20%26%20RTU&descAlignY=58&descSize=15&descColor=c9d1d9" alt="Krish Kumar Header" />
 
 <!-- Dynamic Terminal Typing SVG -->
 <a href="https://github.com/Krishincode">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00F7FF&center=true&vCenter=true&multiline=false&width=720&lines=%24+whoami+%E2%86%92+Python+%26+Backend+Engineer;Building+FastAPI+Services+%26+AI-Powered+Systems;Dual+Degree%3A+IIT+Madras+BS+%2B+B.Tech+CSE+(RTU);Ubuntu+Linux+%7C+DSA+Grinder+%7C+Learn+By+Building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=00F7FF&center=true&vCenter=true&width=800&lines=%24+whoami+%E2%86%92+Python+%26+Backend+Dev;FastAPI+Services+%26+AI+Engineering;Dual+Degree%3A+IIT+Madras+%2B+RTU+Kota;100%2B+DSA+Questions+Solved+%7C+Ubuntu+Linux" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -29,6 +29,7 @@
 <p>
   <img src="https://komarev.com/ghpvc/?username=Krishincode&label=PROFILE+VIEWS&color=00f7ff&style=for-the-badge" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/Krishincode?label=FOLLOWERS&color=00f7ff&style=for-the-badge&logo=github&logoColor=white" alt="GitHub Followers" />
+  <img src="https://img.shields.io/badge/DSA-100%2B_Questions_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="100+ DSA Questions Solved" />
   <img src="https://img.shields.io/badge/OPEN_TO-SWE_%2F_ML_INTERNSHIPS-00f7ff?style=for-the-badge&logo=terminal&logoColor=black" alt="Open to Internships" />
 </p>
 
@@ -55,7 +56,7 @@ class Developer:
             "Data Structures, Algorithms & System Design"
         ]
         self.current_grind = [
-            "Striver's A2Z DSA Sheet (Python)",
+            "100+ DSA Questions Solved (Striver's A2Z Sheet in Python)",
             "100 Days of Machine Learning",
             "Shipping production-ready backend & full-stack builds"
         ]
